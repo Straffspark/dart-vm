@@ -1,0 +1,161 @@
+/* Trippel 20 – tavlan är navigeringen, siffrorna är böjd ståltråd som på en riktig tavla.
+   Färgerna är tavlans egna: svart, sisal, rött och grönt, på en mörkare grön vägg. */
+
+@font-face { font-family: "Sofia Sans"; src: url(fonts/sofia-latin.woff2) format("woff2"); font-weight: 1 1000; font-display: swap;
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family: "Sofia Sans"; src: url(fonts/sofia-latin-ext.woff2) format("woff2"); font-weight: 1 1000; font-display: swap;
+  unicode-range: U+0100-02BA, U+1E00-1E9F, U+1EF2-1EFF, U+20A0-20AB, U+20AD-20C0, U+2C60-2C7F, U+A720-A7FF; }
+@font-face { font-family: "Sofia Smal"; src: url(fonts/sofia-smal-latin.woff2) format("woff2"); font-weight: 1 1000; font-display: swap; }
+
+:root {
+  color-scheme: light;
+  --vagg: #0f5138;
+  --vagg-djup: #0a3d2a;
+  --vagg-linje: #2f7557;
+  --pa-vagg: #ffffff;
+  --pa-vagg-svag: #c0dfcf;
+  --ark: #ffffff;
+  --black: #06291b;
+  --black-svag: #47645a;
+  --linje: #c9d8d0;
+  --sisal: #f2dba0;
+  --sisal-ljus: #fbf2d9;
+  --rod: #d3202f;
+  --gron: #17854a;
+  --gron-ljus: #dff3e7;
+  --rod-ljus: #fce3e4;
+  --text: "Sofia Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --smal: "Sofia Smal", "Arial Narrow", Impact, sans-serif;
+  --kant: 20px;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--vagg); -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: var(--vagg); color: var(--pa-vagg); font: 400 18px/1.45 var(--text); min-height: 100dvh; overflow-wrap: break-word; }
+button, a { font: inherit; color: inherit; -webkit-tap-highlight-color: transparent; touch-action: manipulation; }
+button { cursor: pointer; }
+h1, h2, h3, p, ol, ul { margin: 0; padding: 0; }
+ol, ul { list-style: none; }
+:focus-visible { outline: 3px solid var(--sisal); outline-offset: 3px; }
+.ark :focus-visible { outline-color: var(--black); }
+main { max-width: 1080px; margin: 0 auto; padding: max(16px, env(safe-area-inset-top)) var(--kant) calc(40px + env(safe-area-inset-bottom)); }
+main:focus, [data-fokus]:focus { outline: none; }
+.dold { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.laddar { padding: 40px 0; }
+.trad { display: block; fill: none; stroke: currentColor; stroke-linecap: round; stroke-linejoin: round; }
+
+/* Startsidan */
+.hem { display: grid; gap: 28px; }
+.titel { display: flex; align-items: flex-end; gap: 12px; font: 850 64px/0.82 var(--smal); letter-spacing: -0.01em; }
+.titel .trad { height: 47px; width: auto; }
+.ingress { margin-top: 14px; max-width: 36ch; color: var(--pa-vagg-svag); }
+.tavelyta { margin: 0 -8px; }
+.tavla { display: block; width: 100%; max-width: 520px; height: auto; margin: 0 auto; }
+.tavla a { cursor: pointer; outline: none; }
+.tavla .ton { fill: #fff; opacity: 0; }
+.tavla a:hover .ton { opacity: .16; }
+.tavla a:active .ton { opacity: .3; }
+.tavla a:focus-visible .ton { opacity: .45; }
+.tavla .nr { color: #dfe5e2; stroke-width: 1.7; }
+.start { display: grid; gap: 12px; }
+.knapp { display: block; width: 100%; min-height: 56px; padding: 17px 20px 14px; border: 0; border-radius: 6px; background: var(--rod); color: #fff; font-weight: 700; font-size: 19px; line-height: 1.2; text-align: center; text-decoration: none; }
+.knapp:active { background: #ad1623; }
+.knapp.lugn { background: transparent; box-shadow: inset 0 0 0 2px var(--vagg-linje); }
+.knapp.lugn:active { background: var(--vagg-djup); }
+.hjalp { color: var(--pa-vagg-svag); font-size: 16px; }
+.teman h2, .avsnitt { font: 800 34px/1 var(--smal); }
+.temalista { margin-top: 12px; border-top: 1px solid var(--vagg-linje); }
+.temalista a { display: grid; grid-template-columns: 52px 1fr auto; gap: 14px; align-items: center; padding: 14px 0; border-bottom: 1px solid var(--vagg-linje); text-decoration: none; }
+.temalista .trad { height: 30px; width: auto; justify-self: end; color: var(--sisal); }
+.temalista strong { display: block; font-weight: 700; line-height: 1.25; }
+.temalista small { display: block; font-size: 15px; line-height: 1.35; color: var(--pa-vagg-svag); }
+.temalista .antal { font-size: 15px; color: var(--pa-vagg-svag); font-variant-numeric: tabular-nums; white-space: nowrap; }
+.om { border-top: 1px solid var(--vagg-linje); padding-top: 16px; font-size: 16px; color: var(--pa-vagg-svag); }
+.om summary { cursor: pointer; color: var(--pa-vagg); font-weight: 650; padding: 8px 0; }
+.om p { margin-top: 10px; max-width: 62ch; }
+.om button { margin-top: 14px; background: none; border: 0; padding: 10px 0; text-decoration: underline; text-underline-offset: 3px; color: var(--pa-vagg); }
+
+/* Rad överst på undersidor */
+.topp { display: flex; align-items: center; justify-content: space-between; gap: 12px; min-height: 44px; margin-bottom: 12px; font-size: 16px; }
+.topp a, .topp button { display: inline-flex; align-items: center; min-height: 44px; background: none; border: 0; padding: 0; text-decoration: underline; text-underline-offset: 4px; text-decoration-color: var(--vagg-linje); }
+.topp span { color: var(--pa-vagg-svag); }
+.smal { max-width: 660px; margin: 0 auto; }
+
+/* Temasida */
+.temahuvud { display: flex; gap: 20px; align-items: flex-start; margin: 8px 0 24px; }
+.temahuvud .trad { height: 84px; width: auto; flex: none; color: var(--sisal); }
+.temahuvud h1 { font: 850 44px/0.95 var(--smal); }
+.temahuvud p { margin-top: 8px; color: var(--pa-vagg-svag); }
+.temahuvud strong { color: var(--pa-vagg); }
+.fragelista { margin-top: 24px; border-top: 1px solid var(--vagg-linje); }
+.fragelista a { display: grid; grid-template-columns: 1fr auto; gap: 16px; align-items: center; padding: 14px 0; border-bottom: 1px solid var(--vagg-linje); text-decoration: none; line-height: 1.35; }
+.fragelista .status { display: grid; gap: 6px; justify-items: end; font-size: 15px; color: var(--pa-vagg-svag); }
+.pilar { display: flex; gap: 5px; }
+.pilar i { width: 9px; height: 9px; border-radius: 50%; box-shadow: inset 0 0 0 1.5px currentColor; }
+.pilar i.ja { background: var(--sisal); box-shadow: none; }
+.pilar i.nej { background: #ff8c93; box-shadow: none; }
+
+/* Legget */
+.stallning { display: grid; grid-template-columns: 1fr 92px; gap: 16px; align-items: center; margin-bottom: 18px; }
+.stallning .kvar .trad { height: 68px; width: auto; }
+.kast { display: flex; flex-wrap: wrap; gap: 5px 10px; margin-top: 14px; }
+.kast span { display: flex; gap: 4px; }
+.kast i { width: 6px; height: 16px; border-radius: 3px; box-shadow: inset 0 0 0 1.5px var(--vagg-linje); }
+.kast i.ja { background: var(--sisal); box-shadow: none; }
+.kast i.nej { background: #ff8c93; box-shadow: none; height: 8px; align-self: flex-end; }
+.stallning .tavla { width: 92px; }
+
+/* Frågan */
+.ark { background: var(--ark); color: var(--black); margin: 0 calc(var(--kant) * -1); padding: 24px var(--kant) 28px; }
+.fraga { font-size: 25px; line-height: 1.22; font-weight: 750; letter-spacing: -0.01em; text-wrap: balance; }
+.svar { display: grid; gap: 10px; margin-top: 20px; }
+.svar button { display: flex; align-items: center; justify-content: space-between; gap: 12px; width: 100%; min-height: 58px; padding: 12px 16px; border: 2px solid var(--black); border-radius: 6px; background: #fff; color: var(--black); font-size: 19px; font-weight: 600; line-height: 1.25; text-align: left; }
+.svar button:not(:disabled):active { background: var(--sisal); }
+@media (hover: hover) { .svar button:not(:disabled):hover { background: var(--sisal-ljus); } }
+.svar button:disabled { cursor: default; border-color: var(--linje); color: var(--black-svag); }
+.svar button.ratt { background: var(--gron); border-color: var(--gron); color: #fff; }
+.svar button.fel { background: var(--rod-ljus); border-color: var(--rod); color: var(--black); }
+.svar em { flex: none; font-style: normal; font-size: 15px; font-weight: 700; }
+.svar button.fel em { color: var(--rod); }
+.fakta { margin-top: 18px; max-width: 60ch; }
+.traff { margin-top: 18px; font-weight: 750; }
+.traff + .fakta { margin-top: 4px; }
+.djup { margin-top: 26px; }
+.djup h2 { font: 800 28px/1 var(--smal); }
+.djup > ol { margin-top: 10px; border-top: 2px solid var(--black); }
+.djup li { border-bottom: 1px solid var(--linje); }
+.djup .rubrik { display: grid; grid-template-columns: 18px 1fr; gap: 12px; align-items: start; width: 100%; min-height: 56px; padding: 15px 0; background: none; border: 0; text-align: left; font-weight: 650; line-height: 1.35; }
+.djup .prick { width: 14px; height: 14px; margin-top: 6px; border-radius: 50%; box-shadow: inset 0 0 0 2px var(--black); }
+.djup .ja .prick { background: var(--gron); box-shadow: none; }
+.djup .nej .prick { background: var(--rod); box-shadow: none; }
+.djup .innehall { padding: 0 0 20px 30px; }
+.djup .svar { margin-top: 2px; }
+.djup .svar button { min-height: 50px; font-size: 18px; padding: 10px 14px; }
+.djup .fakta { margin-top: 12px; }
+.vidare { margin-top: 20px; font-size: 17px; }
+.vidare a { display: inline-block; padding: 8px 0; text-underline-offset: 4px; }
+.forald { color: var(--black-svag); font-size: 16px; margin-bottom: 10px; }
+.nasta { position: sticky; bottom: 0; margin: 0 calc(var(--kant) * -1); padding: 12px var(--kant) calc(12px + env(safe-area-inset-bottom)); background: var(--vagg); }
+
+/* Efter legget */
+.slut .trad { height: 120px; width: auto; margin: 18px 0 18px; color: var(--sisal); }
+.slut h1 { font: 850 52px/0.95 var(--smal); }
+.slut > p { margin-top: 10px; max-width: 46ch; color: var(--pa-vagg-svag); }
+.slut .val { display: grid; gap: 12px; margin: 26px 0 34px; }
+
+@media (min-width: 900px) {
+  .hem { grid-template-columns: minmax(0, 520px) 1fr; column-gap: 64px; align-items: start; padding-top: 24px; }
+  .hem .vanster { position: sticky; top: 24px; }
+  .titel { font-size: 88px; }
+  .titel .trad { height: 64px; }
+}
+@media (min-width: 700px) {
+  .ark { margin: 0; padding: 32px; border-radius: 6px; }
+  .nasta { margin: 0; padding-left: 0; padding-right: 0; }
+}
+.hem .vanster { display: grid; gap: 24px; }
+
+@media (prefers-reduced-motion: no-preference) {
+  .traffar .ny { animation: sitter .22s cubic-bezier(.2,.9,.3,1.2); transform-box: fill-box; transform-origin: center; }
+  @keyframes sitter { from { transform: scale(3.4); opacity: 0; } }
+}

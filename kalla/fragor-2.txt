@@ -1,0 +1,155 @@
+#13|Världsmästarna|Alla som har vunnit PDC-VM|13 olika spelare har vunnit PDC-VM till och med 2026.
+Q2|Hur många olika spelare har vunnit PDC-VM till och med 2026?|13|7|10|Priestley, Taylor, Part, van Barneveld, Lewis, van Gerwen, Anderson, Cross, Wright, Price, Smith, Humphries och Littler.
+-|Hur många av dem är engelsmän?|7|4|10|Priestley, Taylor, Lewis, Cross, Smith, Humphries och Littler.
+-|Hur många av dem har vunnit mer än en gång?|7|3|5|Taylor, van Gerwen, Part, Lewis, Anderson, Wright och Littler.
+-|Vem har näst flest PDC-titlar efter Taylor?|Michael van Gerwen|Gary Anderson|Luke Littler|Tre stycken. Fem spelare har två.
+Q2|Vem vann VM både 2011 och 2012?|Adrian Lewis|Gary Anderson|James Wade|Han blev den andre efter Taylor som försvarade titeln.|9
+-|Vilken stad kommer han från, precis som Phil Taylor?|Stoke-on-Trent|Leeds|Sheffield|Taylor var hans mentor.
+-|Vem slog han i finalen 2012?|Andy Hamilton|Gary Anderson|Simon Whitlock|7–3. Hamilton kommer också från Stoke.
+-|Vad har Lewis för smeknamn?|Jackpot|The Machine|Bully Boy|Han vann storvinsten på en spelautomat i Las Vegas men var för ung för att få ut den.
+Q2|Hur gammal var Peter Wright när han vann sitt första VM?|49 år|39 år|44 år|Det var 2020, efter mer än tjugo års försök.|2
+-|Vem slog han i finalen?|Michael van Gerwen|Michael Smith|Gerwyn Price|7–3, i en repris av finalen 2014 som Wright förlorade.
+-|Vem slog han när han vann igen 2022?|Michael Smith|Gary Anderson|James Wade|7–5.
+-|Vad är Wright känd för att byta oftare än någon annan?|Pilar|Tränare|Nationalitet|Han kan byta modell mitt under en turnering. Frisyren byter han också, till varje match.
+Q1|Vem vann VM 2024?|Luke Humphries|Luke Littler|Michael Smith|Han blev dessutom världsetta under turneringen.|17
+-|Vad har Humphries för smeknamn?|Cool Hand|Snakebite|The Nuke|Efter filmen Cool Hand Luke med Paul Newman.
+-|Hur slutade finalen?|7–4|7–1|7–6|Efter underläge 2–4 vann han fem raka set.
+-|Vilken stor turnering vann Humphries 2026, för andra gången?|World Grand Prix|World Matchplay|UK Open|6–4 mot Gerwyn Price. Första gången var 2023.
+Q3|Vem av de här har vunnit både BDO-VM och PDC-VM?|John Part|Adrian Lewis|Eric Bristow|BDO 1994 och PDC 2003 och 2008.|5
+-|Hur många spelare har vunnit båda?|4|6|8|Phil Taylor, Dennis Priestley, John Part och Raymond van Barneveld.
+-|Vem förlorade BDO-finalen 1991 mot Priestley med 0–6?|Eric Bristow|John Lowe|Phil Taylor|
+-|Vem förlorade BDO-finalen 1994 mot Part?|Bobby George|John Lowe|Ronnie Baxter|6–0. George var känd för sina guldkedjor och för att bära in kandelabrar.
+Q2|Hur många VM-finaler förlorade Michael Smith innan han vann 2023?|2|3|4|Sedan vann han med en niodartare på köpet.|9
+-|Vem förlorade han mot 2019?|Michael van Gerwen|Gerwyn Price|Rob Cross|3–7.
+-|Vem förlorade han mot 2022?|Peter Wright|Michael van Gerwen|Gary Anderson|5–7.
+-|Vilken stad kommer Smith från?|St Helens|Blackpool|Derby|Mellan Liverpool och Manchester.
+
+#12|Utgångar|Dubblar, omöjliga tal och huvudräkning|Dubbel 12 avslutar den klassiska niodartaren.
+Q1|Vilken är den högsta möjliga utgången?|170|180|167|Trippel 20, trippel 20 och bull.|9
+-|Vad kallas en utgång på 170?|The Big Fish|The Full Monty|The Hat-trick|
+-|Vilken är den näst högsta möjliga utgången?|167|169|168|Trippel 20, trippel 19 och bull.
+-|Hur mycket är en träff mitt i bull värd som utgång?|50|25|40|Den räknas som en dubbel, 2 × 25.
+Q2|Vilket är det lägsta tal över 1 som inte går att gå ut från på tre pilar?|159|163|169|Alla tal från 2 till 158 går. På engelska kallas de omöjliga talen bogey numbers.
+-|Vilket av de här går inte att gå ut från på tre pilar?|163|161|164|161 är T20, T17 och bull. 164 är T20, T18 och bull.
+-|Hur många tal under 170 är omöjliga utgångar på tre pilar, om man bortser från 1?|7|9|12|159, 162, 163, 165, 166, 168 och 169.
+-|Vilket av de här går att gå ut från på tre pilar?|160|162|165|T20, T20 och D20.
+Q2|Varför gillar många spelare att lämna 32, alltså dubbel 16?|Det går att halvera många gånger|Det är den största sektorn|Den sitter högst upp|32, 16, 8, 4, 2: träffar man enkelt i stället för dubbelt finns en ny dubbel kvar varje gång.
+-|Du har 32 kvar och träffar enkel 16. Vad siktar du på?|Dubbel 8|Dubbel 16|Dubbel 4|16 kvar.
+-|Vilken dubbel siktar man på med 40 kvar?|Dubbel 20|Dubbel 10|Dubbel 4|
+-|Vad kallas dubbel 1 på engelska?|Madhouse|Doghouse|Treehouse|Den som hamnar där har ofta svårt att komma därifrån.
+Q3|Vilken är den högsta utgången på två pilar?|110|120|100|Trippel 20 och bull.
+-|Vilket av de här går inte att gå ut från på två pilar?|99|97|98|98 är T20 och D19. 100 är T20 och D20.
+-|Vad blir T20, T19 och D12?|141|137|147|Det är så de flesta niodartare avslutas.
+-|Vilken är den högsta utgången på en pil?|50|40|60|Bull. Trippel 20 är värd mer men är ingen dubbel.
+Q3|Vem gjorde två utgångar på 170 under samma VM, 2021?|Dirk van Duijvenbode|Danny Baggish|Dave Chisnall|Totalt gjordes sju stycken det året.
+-|Vilken grönsak förknippas han med?|Aubergine|Paprika|Tomat|Han jobbade i ett växthus, och smeknamnet är ”Aubergenius”.
+-|Hur stor andel av sina försök på dubblar satte Littler i VM-finalen 2026?|46 procent|23 procent|35 procent|Allt över 40 procent är mycket bra i en final.
+-|Hur många olika dubblar finns det att gå ut på, med bull inräknad?|21|20|22|Tjugo runt kanten och en i mitten.
+Q1|Vad händer om man går under noll, eller får exakt 1 kvar?|Man blir tjock|Man förlorar legget|Man börjar om från 501|Poängen går tillbaka till vad den var före de tre pilarna. På engelska heter det bust.
+-|Vad är en Shanghai?|Enkel, dubbel och trippel av samma tal|Tre pilar i bull|Tre olika dubblar|Med 20 blir det 120, en klassisk utgång.
+-|Vad är ”bed and breakfast”?|26 poäng|45 poäng|100 poäng|20, 5 och 1. Uttrycket sägs komma från vad en natt på pensionat kostade: två shilling och sex pence.
+-|Vad måste sista pilen träffa i vanlig 501?|En dubbel eller mitten av bull|En trippel|Valfri sektor|
+
+#11|De andra majorerna|Matchplay, Grand Prix, Grand Slam och UK Open|Phil Taylor vann World Grand Prix 11 gånger.
+Q2|Hur många gånger vann Phil Taylor World Matchplay i Blackpool?|16|9|12|Lika många som han har VM-titlar.|16
+-|Vad heter spelplatsen?|Winter Gardens|Circus Tavern|Tower Ballroom|
+-|Vem vann den första upplagan, 1994?|Larry Butler|Phil Taylor|Dennis Priestley|Enda gången en amerikan har vunnit.
+-|Vem har förlorat flest finaler i World Matchplay, till och med 2025?|James Wade|Dennis Priestley|Terry Jenkins|Sex stycken. Han vann den 2007.
+Q1|Vad är speciellt med reglerna i World Grand Prix?|Man måste börja på en dubbel|Man spelar från 701|Man kastar med fyra pilar|Double in, double out. Inga poäng räknas förrän första dubbeln sitter.
+-|Vem gjorde den första niodartaren där, 2011?|Brendan Dolan|James Wade|Phil Taylor|Han började alltså också på en dubbel.
+-|Vad hände i matchen mellan James Wade och Robert Thornton 2014?|Båda gjorde en niodartare|Den slutade oavgjort|Tavlan ramlade ner|Den enda tv-matchen där det har hänt.
+-|Hur många finaler i World Grand Prix förlorade Phil Taylor?|0|2|5|Elva finaler, elva titlar.
+Q2|Vilken turnering kallas dartens FA-cup?|UK Open|Grand Slam|Players Championship Finals|Lottningen är helt öppen efter varje omgång, och amatörer kan möta världsettan.
+-|Var spelas den?|Minehead|Bolton|Brighton|På Butlin's semesterby i Somerset.
+-|Vem vann den 2023 med 11–10 mot Michael van Gerwen?|Andrew Gilding|Danny Noppert|Nathan Aspinall|Gilding var 52 år.
+-|Vem förlorade finalen mot Luke Littler både 2025 och 2026?|James Wade|Luke Humphries|Gerwyn Price|11–2 och 11–7.
+Q2|I vilken stad spelas Grand Slam of Darts?|Wolverhampton|Leicester|Blackpool|
+-|Vem är pokalen uppkallad efter?|Eric Bristow|Sid Waddell|John Lowe|Bristow dog 2018.
+-|Vem har vunnit den flest gånger?|Phil Taylor|Gerwyn Price|Michael van Gerwen|Sex titlar mot tre för de andra två.
+-|Vem vände 0–8 till vinst i finalen 2010?|Scott Waites|James Wade|Gary Anderson|BDO-spelaren slog James Wade med 16–12.
+Q2|Vem förlorade finalen i World Matchplay 2025 mot Luke Littler?|James Wade|Josh Rock|Luke Humphries|18–13.|17
+-|Vad gjorde Littler i semifinalen mot Josh Rock?|En niodartare|Han förlorade 17 raka leg|Han bytte pilar|
+-|Hur slutade den längsta finalen, mellan Gary Anderson och Mensur Suljović 2018?|21–19|18–16|16–14|Man måste vinna med två leg, så det drog ut på tiden.
+-|Vad heter pokalen?|Phil Taylor Trophy|Eric Bristow Trophy|Blackpool Trophy|Sedan 2018.
+Q3|Vem vann World Grand Prix 2024 efter 6–4 mot Luke Humphries?|Mike De Decker|Dimitri Van den Bergh|Gian van Veen|Belgarens första stora titel.|18
+-|Vem vann 2025?|Luke Littler|Luke Humphries|Gerwyn Price|6–1 mot Humphries.
+-|Var spelades turneringen i nästan tjugo år, till 2019?|Dublin|Glasgow|Cardiff|På Citywest Hotel.
+-|I vilken stad spelas den nu?|Leicester|Dublin|Coventry|Sedan 2021.
+
+#10|Damerna|Pionjärerna och rekorden|Trina Gulliver har 10 VM-titlar.
+Q2|Vem har flest VM-titlar på damsidan?|Trina Gulliver|Lisa Ashton|Anastasia Dobromyslova|Tio stycken, alla i BDO:s VM.|5
+-|Hur många vann hon i rad, från 2001?|7|3|5|
+-|Vem bröt sviten 2008?|Anastasia Dobromyslova|Francis Hoenselaar|Deta Hedman|
+-|När vann hon sin tionde titel?|2016|2011|2013|3–2 i finalen mot Deta Hedman.
+Q1|Vem blev den första kvinnan att vinna en match i PDC-VM?|Fallon Sherrock|Lisa Ashton|Beau Greaves|I VM 2020. Smeknamnet blev ”Queen of the Palace”.
+-|Vem slog hon i första omgången?|Ted Evetts|Mensur Suljović|Chris Dobey|3–2, och jublet i Ally Pally gick inte att ta miste på.
+-|Vem slog hon sedan i andra omgången?|Mensur Suljović|Chris Dobey|Rob Cross|3–1. Suljović var seedad elva.
+-|Vem stoppade henne till slut?|Chris Dobey|Michael van Gerwen|Gary Anderson|4–2 i tredje omgången.
+Q1|Vem blev den första kvinnan att nå åttondelsfinal i PDC-VM?|Beau Greaves|Fallon Sherrock|Lisa Ashton|I VM 2027.
+-|Vilken engelsk storspelare slog hon ut med 3–0 i första omgången?|James Wade|Gary Anderson|Gerwyn Price|Hon blev den andra kvinnan som vunnit en match i PDC-VM.
+-|Vem slog hon i tredje omgången, 4–2?|Jack Drayton|Gabriel Clemens|Rob Cross|Drayton var debutant.
+-|Hur många kvinnor var med från start i VM 2027?|5|1|3|Greaves, Sherrock, Lisa Ashton, Gemma Hayter och Vicky Pruim.
+Q3|Vem var den första kvinnan att spela PDC-VM?|Gayl King|Trina Gulliver|Deta Hedman|Hon fick en inbjudan.
+-|Vilket år var det?|2001|2005|2009|
+-|Vilket land kom hon från?|Kanada|England|Nya Zeeland|
+-|Vem var 2020 den första kvinnan att vinna ett tourkort på Q-School?|Lisa Ashton|Fallon Sherrock|Mikuru Suzuki|
+Q2|Hur många år i rad vann Beau Greaves WDF:s VM?|3|4|5|2022, 2023 och 2024.
+-|Hur gammal var hon vid den första titeln?|18 år|21 år|24 år|
+-|Vem slog hon i semifinalen i PDC:s ungdoms-VM 2025?|Luke Littler|Gian van Veen|Josh Rock|6–5 mot den regerande världsmästaren.
+-|Vad har hon för smeknamn?|Beau 'n' Arrow|The Archer|Lady Luck|Pil och båge.
+Q2|Vem vann det första Women's World Matchplay, 2022?|Fallon Sherrock|Beau Greaves|Lisa Ashton|6–3 mot Aileen de Graaf i finalen.
+-|Vem vann 2025?|Lisa Ashton|Beau Greaves|Fallon Sherrock|6–5 mot Sherrock.
+-|Vad blev Sherrock först av alla kvinnor med 2023?|En niodartare i tv|Att vinna en major|Att leda världsrankningen|I MODUS Super Series.
+-|Vem mötte hon i finalen i Nordic Darts Masters 2021?|Michael van Gerwen|Peter Wright|Dimitri Van den Bergh|Hon förlorade med 7–11, som första kvinna i en PDC-final i tv.
+
+#9|Niodartare|Perfekta leg och missar på sista pilen|9 pilar är det minsta som krävs för 501.
+Q3|Hur många niodartare gjordes i PDC-VM till och med 2026?|16|24|38|Den första kom 2009, så det blir nästan en om året.
+-|Vem gjorde den sjuttonde, i VM 2027?|Martin Schindler|Kevin Doets|Luke Littler|Tysken gjorde den i tredje omgången mot Krzysztof Ratajski.
+-|Vilket VM har flest niodartare, tre stycken?|2022|2014|2017|William Borland, Darius Labanauskas och Gerwyn Price.
+-|Vilka två har gjort två var i PDC-VM?|Van Barneveld och Lewis|Taylor och van Gerwen|Anderson och Smith|2009 och 2010, respektive 2011 och 2015.
+Q1|Vem gjorde en niodartare i VM-finalen 2023?|Michael Smith|Michael van Gerwen|Gerwyn Price|Många kallar det för tidernas bästa leg.|13
+-|Vad hände precis före Smiths sista tre pilar?|Van Gerwen missade sin egen niodartare|Strömmen gick|Publiken sprang upp på scenen|Han träffade åtta perfekta och missade dubbeln.
+-|Vilken dubbel missade van Gerwen?|Dubbel 12|Dubbel 16|Dubbel 20|
+-|Vilken kommentator utbrast att han inte kunde prata?|Wayne Mardle|Sid Waddell|Rod Studd|Klippet från Sky Sports har setts miljontals gånger.
+Q2|Vem gjorde den första niodartaren i en VM-final?|Adrian Lewis|Phil Taylor|Gary Anderson|2011.|13
+-|Vem var motståndaren?|Gary Anderson|Michael van Gerwen|Andy Hamilton|
+-|Vem vann finalen?|Adrian Lewis|Gary Anderson|Phil Taylor|7–5.
+-|Hur många av de två niodartarna i VM-finaler gjordes av den som vann?|Båda|Ingen|Bara en|Lewis 2011 och Smith 2023.
+Q2|Vem gjorde den första niodartaren i tv, 1984?|John Lowe|Eric Bristow|Jocky Wilson|I MFI World Matchplay den 13 oktober.|5
+-|Vem var motståndaren?|Keith Deller|Eric Bristow|Bobby George|
+-|Vilken summa stängde han på de tre sista pilarna?|141|170|167|Efter två 180:or.
+-|Vem gjorde den första niodartaren i PDC-VM?|Raymond van Barneveld|Phil Taylor|Adrian Lewis|Mot Jelle Klaasen i kvartsfinalen 2009.
+Q2|Vem gjorde den allra första niodartaren i ett VM, 1990?|Paul Lim|Phil Taylor|Bob Anderson|Mot Jack McKenna i andra omgången.|4
+-|Vem vann det VM:et?|Phil Taylor|Eric Bristow|Paul Lim|Taylors första titel.
+-|Vad hände när Lim, 63 år gammal, mötte Gary Anderson i VM 2018?|Han missade en ny niodartare på sista pilen|Han gjorde en ny niodartare|Han slog ut Anderson|Åtta perfekta pilar, sedan miss på dubbel 12.
+-|Vilket land spelar Lim för?|Singapore|Japan|Filippinerna|
+Q3|På hur många olika sätt kan man gå ut från 501 på nio pilar?|3 944|144|27|Räknar man ordningen på träffarna blir det tusentals.|12
+-|Var slutar mer än hälften av de sätten?|I bull|På dubbel 12|På dubbel 20|2 296 av dem.
+-|Vilka två har gjort flest niodartare i tv, elva var?|Taylor och van Gerwen|Littler och Humphries|Wade och Anderson|
+-|Vem har gjort två niodartare i samma tv-match?|Phil Taylor|Michael van Gerwen|Luke Littler|I Premier League-finalen 2010.
+
+#8|Tavlan och pilarna|Mått, färger och material|Trippel- och dubbelringen är 8 millimeter breda.
+Q1|Hur långt är det från linjen till tavlan?|2,37 meter|2,50 meter|2,74 meter|Mätt längs golvet till tavlans framsida.
+-|Hur högt sitter mitten av tavlan?|1,73 meter|1,60 meter|1,85 meter|
+-|Hur långt är det från linjen snett upp till bull?|2,93 meter|2,50 meter|2,74 meter|Bra kontrollmått när man hänger upp en tavla.
+-|Vad kallas kastlinjen på engelska?|Oche|Line of fire|Crease|Det uttalas ungefär ”åcki”.
+Q3|Hur bred är trippelringen?|8 mm|12 mm|15 mm|Dubbelringen är lika bred. En pil är ofta 6–7 mm tjock, så det finns inte mycket marginal.
+-|Hur stor är diametern på innersta bull?|Ungefär 13 mm|Ungefär 20 mm|Ungefär 28 mm|12,7 mm, en halv tum.
+-|Hur stor är hela tavlans diameter?|Ungefär 45 cm|Ungefär 52 cm|Ungefär 60 cm|451 mm. Själva poängytan är ungefär 34 cm.
+-|Vad är ringen runt bull värd?|25|30|50|
+Q1|Vilka tal ligger bredvid 20 på tavlan?|1 och 5|3 och 7|12 och 18|En liten miss straffar sig direkt. Det är hela tanken med ordningen.
+-|Vilket tal sitter rakt nedanför bull?|3|6|19|
+-|Vilka tal ligger bredvid 19?|3 och 7|1 och 5|16 och 17|
+-|Vad blir summan av alla tal runt tavlan?|210|180|200|1 till 20.
+Q2|Vad är en riktig darttavla gjord av?|Sisal|Kork|Tagel|Fibrer från en agaveväxt. Hålen sluter sig när pilen dras ut.
+-|Vad gjordes tavlor ofta av förr?|Almträ|Ek|Halm|De fick ligga i blöt för att inte spricka.
+-|Vem brukar få äran för talens ordning?|Brian Gamlin|John Lowe|William Shakespeare|En snickare från Lancashire, 1896. Om det är sant är omdiskuterat.
+-|Vad används för att skilja sektorerna åt?|Metalltrådar|Målad kant|Plastlister|Ju tunnare trådar, desto färre pilar studsar ut.
+Q1|Vilken färg har trippel 20?|Röd|Grön|Svart|De svarta sektorerna har röda dubblar och tripplar, de ljusa har gröna.
+-|Vilken färg har trippel 19?|Grön|Röd|Svart|19 är en ljus sektor.
+-|Vilken färg har innersta bull?|Röd|Grön|Gul|Ringen runt om är grön.
+-|Hur många fält ger 60 poäng på en pil?|1|2|3|Bara trippel 20.
+Q2|Vad får en pil väga som mest i tävling?|50 gram|30 gram|40 gram|De flesta proffs kastar pilar på ungefär 20–25 gram.
+-|Vilken metall är proffsens pilar gjorda av?|Volfram|Aluminium|Titan|Tungt metallslag som ger smala pilar, så att tre får plats i trippeln.
+-|Vad heter vingarna längst bak på pilen?|Flights|Shafts|Barrels|Barrel är greppet och shaft är skaftet.
+-|Hur lång får pilen vara som mest?|Ungefär 30 cm|Ungefär 15 cm|Ungefär 20 cm|30,5 cm. Ingen använder så långa.

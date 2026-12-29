@@ -1,0 +1,181 @@
+#20|180 och snitt|Maximum, snitt och rekord|Tre pilar i trippel 20 ger 180.
+Q1|Vad är det högsta man kan få på tre pilar?|180|170|150|Tre trippel 20. På engelska heter det maximum, och publiken på Ally Pally svarar med att hålla upp sina 180-skyltar.|12
+-|Hur mycket ger tre trippel 19?|171|177|174|Det är den näst bästa serien med tre likadana trippelträffar.
+-|Vad kallas 100 poäng på tre pilar?|Ton|Maximum|Shanghai|140 kallas på samma sätt ton-forty.
+-|Vilken serie ger 140?|T20, T20, 20|T20, T19, 20|T20, T20, 18|60 + 60 + 20.
+Q2|Hur många 180:or slog Michael Smith under VM 2022, rekord för en spelare i ett VM?|83|61|48|Rekordet räckte ändå inte till titeln: han förlorade finalen mot Peter Wright.|13
+-|Hur många 180:or slog Luke Littler när han vann VM 2026?|73|84|97|Det var flest av alla det året, tio färre än Smiths rekord.
+-|Vad kallas priset till den som slår flest 180:or i VM?|Ballon d'Art|Golden Arrow|Maximum Cup|En ordlek med fotbollens Ballon d'Or.
+-|Ungefär hur många 180:or slogs sammanlagt i rekordturneringen VM 2026?|1 100|650|2 000|Den exakta siffran är 1 127. Startfältet hade just utökats till 128 spelare.
+Q3|Vad är rekordet i antal 180:or av en spelare i en och samma VM-match?|24|16|19|Två spelare delar det, och båda gjorde det i samma VM, 2022.
+-|Vilka två delar rekordet på 24?|Wright och Smith|Van Gerwen och Anderson|Littler och Humphries|Peter Wright i semifinalen och Michael Smith i finalen, båda 2022.
+-|Vem mötte Peter Wright i semifinalen 2022 där han slog 24?|Gary Anderson|Michael van Gerwen|James Wade|Wright gick vidare och tog sin andra VM-titel.
+-|Hur många 180:or slog finalisterna sammanlagt i VM-finalen 2017?|42|48|56|Gary Anderson slog 22 och Michael van Gerwen 20. Det är rekord för en final.
+Q2|Vem har det högsta snittet i en VM-match, 114,05?|Michael van Gerwen|Phil Taylor|Luke Littler|Det kom i semifinalen 2017.|3
+-|Vem mötte han i den matchen?|Raymond van Barneveld|Peter Wright|Adrian Lewis|En helt nederländsk semifinal.
+-|Vad snittade van Barneveld i samma match, trots att han förlorade?|109,34|91,20|98,75|Ett snitt som hade räckt till vinst mot nästan vem som helst.
+-|Vad snittade van Gerwen över hela turneringen 2017?|106,37|99,80|112,40|Det är det högsta för ett helt VM.
+Q2|Vad blir snittet per tre pilar om man går ut från 501 på nio pilar?|167|180|155|501 delat med 9, gånger 3. Högre snitt i ett leg går inte att få.|9
+-|Hur många pilar behövs från 501 för ett snitt strax över 100?|15|12|18|501 / 15 × 3 = 100,2. Därför är 100 i snitt ett så bra mått på toppklass.
+-|Vad blir snittet om man går ut på 12 pilar?|125,25|133,75|140,50|501 / 12 × 3.
+-|Vad blir snittet om man går ut på 18 pilar?|83,50|75,15|79,30|501 / 18 × 3.
+Q3|Hur många VM-matcher i rad snittade Michael van Gerwen över 100 mellan 2016 och 2019?|19|8|12|Ingen annan har haft en så lång svit i VM.|3
+-|Vem förlorade VM-finalen 2020 trots att han hade det högre snittet?|Michael van Gerwen|Gary Anderson|Michael Smith|102,88 mot Peter Wrights 102,79. Wright vann med 7–3.
+-|Vilket är det högsta snittet av en förlorande VM-finalist till och med 2026?|104,93|99,41|101,13|Gary Anderson mot van Gerwen 2017.
+-|Hur många 180:or slog Kevin Doets mot Connor Scutt i VM 2027, rekord för en andraomgång?|13|9|11|Han missade dessutom dubbel 12 för en niodartare i samma match.
+
+#19|Finalerna|Klassiker, nollor och sudden death|Phil Taylor spelade 19 PDC-VM-finaler.
+Q1|Vem har spelat flest finaler i PDC-VM?|Phil Taylor|Michael van Gerwen|Dennis Priestley|19 finaler mellan 1994 och 2018. Räknar man med BDO blir det 21.|16
+-|Hur många av sina 19 finaler förlorade Taylor?|5|2|3|1994, 2003, 2007, 2015 och 2018.
+-|Vem har spelat näst flest finaler, till och med 2026?|Michael van Gerwen|Gary Anderson|Peter Wright|Sju finaler: 2013, 2014, 2017, 2019, 2020, 2023 och 2025.
+-|Vilka två har båda spelat fem PDC-VM-finaler?|Priestley och Anderson|Lewis och Wright|Part och Manley|Dennis Priestley 1994–2000 och Gary Anderson 2011–2021.
+Q2|Vem låg under med 0–3 i set mot Phil Taylor i finalen 2007 men vann med 7–6?|Raymond van Barneveld|John Part|Kevin Painter|Taylor har själv kallat den för den bästa final han varit med i.|3
+-|Hur avgjordes matchen?|I ett sudden death-leg|På domslut|Efter omspel nästa dag|Allt stod och vägde i ett enda leg.
+-|Vilken arena hade VM för sista gången det året?|Circus Tavern|Lakeside|Winter Gardens|Året därpå flyttade VM till Alexandra Palace.
+-|Hur mycket skilde det mellan finalisternas snitt?|0,07 poäng|5,30 poäng|11,20 poäng|Van Barneveld 100,93 och Taylor 100,86.
+Q3|Hur många PDC-VM-finaler har slutat 7–6, till och med 2026?|4|1|9|2003, 2004, 2007 och 2015. Phil Taylor spelade i alla fyra.|16
+-|Vem förlorade med 6–7 mot Taylor 2004?|Kevin Painter|Peter Manley|Mark Dudbridge|Painter kallas ”The Artist”.
+-|Hur många av de fyra finalerna vann Taylor?|1|2|3|Bara den mot Kevin Painter 2004.
+-|Vem vann finalen 2015 med 7–6?|Gary Anderson|Adrian Lewis|Michael van Gerwen|Det var Andersons första VM-titel.
+Q2|Vem har förlorat två VM-finaler med 0–7?|Peter Manley|Dennis Priestley|John Part|Mot Phil Taylor både 2002 och 2006.|16
+-|Hur många PDC-VM-finaler förlorade Manley totalt?|3|4|5|1999, 2002 och 2006, alla mot Taylor.
+-|Vad väckte uppståndelse efter finalen 2002?|Manley vägrade skaka hand|Manley lämnade scenen mitt i matchen|Pokalen gick sönder|Han gick av scenen utan att ta Taylor i hand.
+-|Vem förlorade finalen 2001 med 0–7?|John Part|Rod Harrington|Dennis Priestley|Två år senare tog Part revansch och vann finalen med 7–6.
+Q1|Hur slutade VM-finalen 2026 mellan Luke Littler och Gian van Veen?|7–1|7–3|7–5|Littler snittade 106,02 och försvarade titeln.|17
+-|Vem förlorade mot Littler i semifinalen 2026?|Ryan Searle|Jonny Clayton|Gary Anderson|6–1 i set.
+-|Hur många 180:or slog Littler i finalen?|16|19|24|Han satte dessutom 46 procent av sina försök på dubblarna.
+-|Hur många set krävs för att vinna en VM-final?|7|5|6|Så har det varit sedan år 2000. Före det räckte sex set.
+Q3|Vem förlorade fyra VM-finaler mot Phil Taylor mellan 1996 och 2000?|Dennis Priestley|Rod Harrington|Alan Warriner|1996, 1997, 1998 och 2000. Men den allra första finalen, 1994, vann Priestley.|13
+-|Vad var speciellt med Priestleys förlust 1996?|Han hade högre snitt än Taylor|Han ledde med 5–0|Han gjorde en niodartare|101,48 mot Taylors 98,52.
+-|Hur slutade finalen 1998?|6–0|6–4|6–2|Enda gången en final till sex set slutade med nolla.
+-|Vilket smeknamn har Priestley?|The Menace|The Iceman|Old Stoneface|Efter den engelska seriefiguren Dennis the Menace.
+
+#18|Skrällar och drama|Debutanter, kvalspelare och favoriter som föll|2018 vann debutanten Rob Cross hela VM.
+Q1|Vem vann VM 2018 i sin allra första VM-turnering?|Rob Cross|Luke Humphries|Michael Smith|Året innan hade han precis blivit proffs på heltid.|13
+-|Vad jobbade Cross med innan han blev proffs?|Elektriker|Brevbärare|Murare|Därav smeknamnet ”Voltage”.
+-|Vem slog han i finalen?|Phil Taylor|Michael van Gerwen|Gary Anderson|7–2, i Taylors sista VM-match.
+-|Vem slog han i en rysare till semifinal, 6–5 i set?|Michael van Gerwen|Raymond van Barneveld|Peter Wright|Van Gerwen var regerande mästare och etta på rankningen.
+Q2|Vilken kvalspelare gick hela vägen till VM-finalen 2008?|Kirk Shepherd|Mark Dudbridge|Wayne Mardle|En av de största överraskningarna i turneringens historia.
+-|Hur gammal var Shepherd när han spelade finalen?|21 år|24 år|34 år|Han var då den yngste som spelat en PDC-VM-final. Rekordet är i dag Luke Littlers.
+-|Vem vann finalen med 7–2?|John Part|Phil Taylor|Raymond van Barneveld|Parts andra PDC-VM-titel.
+-|Vad är speciellt med vinnarens snitt, 92,86?|Lägst av alla vinnare i en PDC-VM-final|Högst av alla vinnare i en PDC-VM-final|Exakt samma som förlorarens|Adrian Lewis är näst lägst med 93,06 från 2012.
+Q2|David Munyua skrällde i första omgången av VM 2026. Vilket land kommer han från?|Kenya|Uganda|Sydafrika|Han vände och slog Mike De Decker med 3–2.|6
+-|Vad jobbar Munyua med vid sidan av darten?|Veterinär|Pilot|Lärare|Han var den första kenyanen i VM.
+-|Vilken stor titel hade De Decker vunnit drygt ett år tidigare?|World Grand Prix|UK Open|Premier League|Han slog Luke Humphries i finalen 2024.
+-|Vilket land spelar De Decker för?|Belgien|Nederländerna|Luxemburg|
+Q2|Vem vann med 5–0 mot Michael van Gerwen i kvartsfinalen i VM 2021?|Dave Chisnall|Stephen Bunting|Gerwyn Price|Van Gerwen fick inte med sig ett enda set.|3
+-|Vem åkte regerande mästaren Peter Wright ut mot samma år?|Gabriel Clemens|Michael Smith|James Wade|Tysken vann med 4–3 i tredje omgången.
+-|Hur långt gick Clemens i VM 2023, som förste tysk?|Till semifinal|Till final|Till kvartsfinal|Där tog det stopp mot blivande mästaren Michael Smith.
+-|Vad satte Gerwyn Price på sig under kvartsfinalen mot Clemens 2023?|Hörselkåpor|Solglasögon|En mössa|För att stänga ute publiken. Det hjälpte inte: han förlorade med 1–5.
+Q2|Förra årets finalist Gian van Veen åkte ut i tredje omgången i VM 2027. Mot vem?|Daryl Gurney|Alan Soutar|Dave Chisnall|4–3 i set den 28 december 2026.
+-|Vilket land kommer Gurney från?|Nordirland|Skottland|Wales|Han var med och vann lag-VM för Nordirland 2025.
+-|Vad har Gurney för smeknamn?|Superchin|Goldfinger|The Bullet|
+-|Vem åkte Gurneys landsman Josh Rock ut mot redan i första omgången?|Adam Gawlas|Karel Sedláček|Martin Schindler|Tjecken vann med 3–1.
+Q3|Hur gammal var den yngste spelaren någonsin i PDC-VM?|16 år|17 år|18 år|16 år och 37 dagar, i VM 2007.|17
+-|Vad heter han?|Mitchell Clegg|Luke Littler|Jelle Klaasen|En australiensare.
+-|Vem är den yngste som har vunnit en match i PDC-VM?|Luke Littler|Mitchell Clegg|Michael van Gerwen|16 år och 333 dagar, i VM 2024.
+-|Vem är den äldste som har vunnit en match i PDC-VM?|Paul Lim|Phil Taylor|John Lowe|71 år, i VM 2026.
+
+#17|Luke Littler|Tonåringen som tog över|17 år gammal blev Littler världsmästare.
+Q1|Hur gammal var Luke Littler när han vann sitt första VM?|17 år|18 år|19 år|Han vann den 3 januari 2025, knappt tre veckor före sin 18-årsdag.|13
+-|Vem slog han i finalen?|Michael van Gerwen|Luke Humphries|Stephen Bunting|7–3 i set.
+-|Vem hade tidigare varit yngste vinnaren av PDC-VM?|Michael van Gerwen|Adrian Lewis|Rob Cross|24 år gammal 2014. Han förlorade alltså rekordet i en final där han själv spelade.
+-|Vilket år är Littler född?|2007|2005|2006|Den 21 januari, tre veckor efter finalen mellan van Barneveld och Taylor.
+Q1|Vem förlorade Littler VM-finalen 2024 mot, när han var 16 år?|Luke Humphries|Michael Smith|Rob Cross|7–4 i set. Littler var VM-debutant.|19
+-|Vad ledde Littler med innan matchen vände?|4–2|5–1|6–3|Han hade en pil för att gå upp till 5–2, men missade dubbeln.
+-|Vem vann Littler mot i semifinalen?|Rob Cross|Gary Anderson|Dave Chisnall|6–2 mot mästaren från 2018.
+-|Vilken snabbmat blev en snackis efter hans segrar det året?|Kebab|Fish and chips|Pizza|Han berättade att han brukade fira med en.
+Q3|Vilket snitt hade Littler i det fjärde setet i sin första match i VM 2025?|140,91|152,10|167,00|Det är VM-rekord för ett enskilt set.|20
+-|Vem mötte han?|Ryan Meikle|Ian White|Ryan Joyce|Littler vann med 3–1.
+-|Vad hände i intervjun på scenen direkt efteråt?|Han började gråta|Han tappade pokalen|Han friade till sin flickvän|Pressen släppte och han fick avbryta intervjun.
+-|Hur många omgångar hade VM 2025 innan kvartsfinalerna?|4|2|6|Med 96 spelare gick de seedade in i andra omgången.
+Q2|Hur många spelare har försvarat titeln i PDC-VM, till och med Littler 2026?|4|5|7|Phil Taylor, Adrian Lewis, Gary Anderson och Luke Littler.|13
+-|Vilken av de här har aldrig försvarat sin titel?|Michael van Gerwen|Gary Anderson|Adrian Lewis|Van Gerwens tre titlar kom 2014, 2017 och 2019.
+-|Vem förlorade med 0–5 mot Littler i kvartsfinalen 2026?|Krzysztof Ratajski|Justin Hood|Jonny Clayton|Polacken hade aldrig varit längre i ett VM än så.
+-|Vad snittade Littler i finalen 2026?|106,02|98,34|101,13|Mot 102,73 i finalen året innan.
+Q2|När blev Littler världsetta för första gången?|November 2025|Januari 2024|Januari 2025|Det skedde i samband med Grand Slam of Darts.
+-|Vem tog han över förstaplatsen från?|Luke Humphries|Michael van Gerwen|Michael Smith|
+-|Vilken turnering vann han 2024 i finalen med 16–3?|Grand Slam of Darts|World Matchplay|UK Open|Motståndare var Martin Lukeman.
+-|Vilket pris fick Littler av BBC 2024?|Årets unga idrottare|Årets idrottare|Årets lag|I huvudomröstningen blev han tvåa bakom löparen Keely Hodgkinson.
+Q1|Vilket smeknamn har Littler?|The Nuke|The Kid|The Rocket|Det rimmar på Luke.|2
+-|Vilket fotbollslag håller han på?|Manchester United|Liverpool|Everton|Han har varit gäst på Old Trafford.
+-|Vilken artist gör hans entrélåt ”Greenlight”?|Pitbull|Eminem|Drake|Med Flo Rida och LunchMoney Lewis.
+-|Vilken stad i England förknippas han med?|Warrington|Stoke-on-Trent|Newcastle|Han är född i grannstaden Runcorn.
+
+#16|Phil Taylor|Mannen som vann nästan allt|Phil Taylor vann VM 16 gånger.
+Q1|Hur många VM-titlar har Phil Taylor sammanlagt?|16|12|14|Nästa på listan har fem.|13
+-|Hur många av dem är i PDC?|14|15|16|1995–2002, 2004–2006, 2009, 2010 och 2013.
+-|Hur många år i rad vann han PDC-VM från 1995?|8|5|6|Sviten bröts av John Part 2003.
+-|Vilka år vann han BDO-VM?|1990 och 1992|1988 och 1990|1992 och 1993|Mot Eric Bristow och Mike Gregory.
+Q2|Vem stoppade Taylors svit på 44 raka vinster i VM?|John Part|Dennis Priestley|Raymond van Barneveld|I finalen 2003, som slutade 7–6.|19
+-|Vilket land kommer Part från?|Kanada|USA|Australien|Den förste från ett land utanför Storbritannien som vann PDC-VM.
+-|När började sviten?|1995|1990|1999|Taylor var obesegrad i VM i åtta raka turneringar.
+-|Vad har Part för smeknamn?|Darth Maple|The Moose|Captain Canada|Star Wars möter lönnlövet.
+Q2|Vad var oddset på Taylor inför hans första VM-seger 1990?|125 gånger pengarna|12 gånger pengarna|3 gånger pengarna|Han var oseedad och slog sin egen läromästare i finalen.|5
+-|Vem var läromästaren?|Eric Bristow|John Lowe|Bob Anderson|Taylor vann med 6–1.
+-|Hur mycket lånade Bristow ut så att Taylor kunde satsa på darten?|10 000 pund|500 pund|100 000 pund|
+-|Vad tillverkade Taylor innan han blev proffs?|Toaletthandtag i keramik|Darttavlor i trä|Flaskor i glas|Hemstaden Stoke-on-Trent är centrum för Englands keramikindustri.
+Q2|Vem mötte Taylor i sin sista VM-final, 2018?|Rob Cross|Michael van Gerwen|Gary Anderson|Taylor förlorade med 2–7 och slutade sedan på touren.|18
+-|Hur gammal var han då?|57 år|49 år|53 år|
+-|När vann han sin sista VM-titel?|2013|2009|2010|Mot Michael van Gerwen, 7–4.
+-|Hur gammal var han vid den sista titeln, rekord för en mästare i PDC?|52 år|45 år|49 år|
+Q3|Vilket är det högsta snittet i en PDC-VM-final till och med 2026?|110,94|108,06|114,05|Taylor mot Raymond van Barneveld 2009. 114,05 är rekordet för alla matcher, men det kom i en semifinal.|20
+-|Hur slutade finalen 2009?|7–1|7–5|7–6|Van Barneveld snittade 101,18 och fick ändå bara med sig ett set.
+-|Vilka har de tre högsta vinnarsnitten i finaler?|Taylor, van Gerwen och Cross|Taylor, Littler och Anderson|Van Gerwen, Humphries och Lewis|110,94 (2009), 108,06 (2017) och 107,67 (2018).
+-|Hur många PDC-VM spelade Taylor?|25|17|21|Alla från 1994 till 2018.
+Q3|Taylor blev tvåa när BBC:s tittare röstade fram årets idrottare 2010. Vem vann?|Jockeyn A.P. McCoy|Golfaren Graeme McDowell|Boxaren David Haye|Taylor var den förste dartspelaren bland de två främsta.
+-|Hur många majortitlar vann Taylor i karriären?|87|52|68|
+-|Hur många proffsturneringar vann han totalt?|214|248|305|
+-|Hur många matcher vann han i PDC-VM?|110|74|92|Mellan 1994 och 2018.
+
+#15|Pengarna|Prispengar, sponsorer och ranking|15 000 pund får den som åker ut i första omgången.
+Q1|Hur mycket fick vinnaren av VM 2026?|1 miljon pund|500 000 pund|750 000 pund|För första gången i historien. Året innan var förstapriset hälften så stort.
+-|Hur stor var den totala prissumman?|5 miljoner pund|2,5 miljoner pund|10 miljoner pund|En fördubbling från 2025.
+-|Hur mycket fick den förlorande finalisten?|400 000 pund|500 000 pund|650 000 pund|
+-|Vem fick den första miljonen?|Luke Littler|Luke Humphries|Gian van Veen|
+Q2|Hur mycket fick Dennis Priestley för segern i det första PDC-VM 1994?|16 000 pund|25 000 pund|100 000 pund|Förstapriset 2026 var drygt sextio gånger så stort.|1
+-|Hur stor var hela prissumman 1994?|64 000 pund|120 000 pund|250 000 pund|
+-|När nådde den totala prissumman en miljon pund?|2010|2000|2005|
+-|När blev förstapriset 100 000 pund för första gången?|2006|2010|2014|Phil Taylor vann.
+Q2|Vad får en spelare som åker ut i första omgången i VM 2027?|15 000 pund|5 000 pund|7 500 pund|128 spelare är alltså garanterade den summan.
+-|Vad får de som åker ut i kvartsfinal?|100 000 pund|60 000 pund|250 000 pund|
+-|Vad får de som åker ut i semifinal?|200 000 pund|250 000 pund|350 000 pund|
+-|Vad får de som åker ut i åttondelsfinal?|60 000 pund|35 000 pund|90 000 pund|
+Q3|Vad hände med bonusen för en niodartare i VM 2027?|Den togs bort|Den fördubblades|Den blev en bil|Martin Schindler gjorde ändå en, i tredje omgången.|9
+-|Hur stor var bonusen i VM 2026?|60 000 pund|25 000 pund|40 000 pund|Ingen lyckades göra någon det året.
+-|Vad fick John Lowe för den första niodartaren i tv, 1984?|102 000 pund|2 000 pund|25 000 pund|
+-|Vad fick Paul Lim för sin niodartare i BDO-VM 1990?|52 000 pund|5 200 pund|24 000 pund|Mer än dubbelt så mycket som Phil Taylor fick för att vinna hela turneringen.
+Q2|Vad avgör en spelares plats på PDC:s världsranking?|Prispengar under två år|Snittet under ett år|Antal vunna turneringar|Därför kan en enda VM-titel lyfta någon ända till toppen.
+-|Vad heter rankningen?|Order of Merit|Power Ranking|Race to Ally Pally|
+-|Hur många spelare har ett tourkort?|128|64|96|Kortet ger rätt att spela PDC:s tour. De flesta som saknar ett kvalar genom Q-School.
+-|Hur många från rankningen kvalade direkt till VM 2026?|40|16|64|Ytterligare 40 kom via Pro Tour och 48 via internationella kval.
+Q3|Vilket företag har namnet på VM sedan 2024?|Paddy Power|Ladbrokes|Betfred|Irländskt spelbolag, känt för sina gröna skyltar.
+-|Vem var den första sponsorn, 1994?|Skol|Guinness|Embassy|Ett ölmärke.
+-|Vem var sponsor längst, 2003–2014?|Ladbrokes|William Hill|Unibet|
+-|Vad sålde Cazoo, som sponsrade VM 2023?|Begagnade bilar|Mobilabonnemang|Pizza|Det blev bara ett år.
+
+#14|Arenorna|Hallarna, publiken och en oväntad gäst|VM spelades 14 gånger på Circus Tavern.
+Q1|Var har PDC-VM spelats sedan 2008?|Alexandra Palace|The O2 Arena|Wembley Arena|I folkmun Ally Pally, på en kulle i norra London.
+-|Vem vann det första VM som spelades där?|John Part|Phil Taylor|Raymond van Barneveld|
+-|Vad hände 16 dagar efter att palatset öppnade 1873?|Det brann ner|Det blev sjukhus|Drottningen köpte det|Det byggdes upp igen och öppnade två år senare.
+-|Vad började sändas därifrån 1936?|BBC:s reguljära tv-sändningar|Radions första fotbollsmatch|Väderrapporter till sjöfarten|Sändarmasten står kvar.
+Q2|I vilken ort låg Circus Tavern, VM:s första hem?|Purfleet|Blackpool|Frimley Green|I Essex, öster om London.|1
+-|Vilka år spelades PDC-VM där?|1994–2007|1990–1999|1978–2007|
+-|Vem vann flest titlar där?|Phil Taylor|Dennis Priestley|John Part|Elva av sina fjorton PDC-titlar tog han på Circus Tavern.
+-|Vem vann den sista finalen på Circus Tavern?|Raymond van Barneveld|John Part|Phil Taylor|2007.
+Q2|Vad är nytt med spelplatsen i VM 2027?|Det spelas i Great Hall|Det spelas utomhus|Det spelas i två städer|Den största salen i Alexandra Palace.
+-|Var i palatset spelades VM tidigare?|West Hall|Palm Court|Teatern|I nitton år, från 2008 till 2026.
+-|Hur många får plats i den nya salen?|5 000|8 000|12 000|West Hall tog ungefär 3 200.
+-|Ungefär hur många biljetter fanns till VM 2027?|180 000|45 000|90 000|De fördelades genom lottning.
+Q1|Vilket djur har stört så många spelare på VM-scenen att det blivit en egen kändis?|En geting|En duva|En fladdermus|Den dras troligen till scenljuset och värmen.
+-|Vad sjunger publiken helst när den ska upp ur stolarna?|Stand up if you love the darts|You'll never walk alone|Sweet Caroline|På melodin till Go West.
+-|Vad hör till för publiken på VM?|Att klä ut sig|Att vara helt tyst|Att ha med egna pilar|
+-|Vilken låt spelas i pauserna och får hela hallen att hoppa?|Chase the Sun|The Final Countdown|Sandstorm|Av den italienska gruppen Planet Funk.
+Q2|Vad var speciellt med publiken i VM 2021?|Den fick bara komma första dagen|Den fick bara stå|Den var större än någonsin|Sedan stängde pandemin dörrarna.
+-|Vem vann inför tomma läktare?|Gerwyn Price|Peter Wright|Gary Anderson|
+-|Var spelades World Matchplay 2020, det enda året utanför Blackpool?|Milton Keynes|Wolverhampton|Coventry|Även det utan publik.
+-|Vem vann World Matchplay 2020?|Dimitri Van den Bergh|Gary Anderson|Michael van Gerwen|18–10 mot Gary Anderson.
+Q2|Vem har VM-pokalen fått sitt namn efter?|Sid Waddell|Eric Bristow|Phil Taylor|Den heter Sid Waddell Trophy.
+-|Vad var Waddell känd som?|Kommentator|Domare|Pokalmakare|Med liknelser ingen annan kom på.
+-|Vilken historisk person jämförde han Eric Bristow med?|Alexander den store|Napoleon|Julius Caesar|Alexander grät vid 33 för att det inte fanns fler världar att erövra. Bristow var bara 27.
+-|När delades pokalen ut med hans namn för första gången?|2013|1994|2008|Waddell dog i augusti 2012.
